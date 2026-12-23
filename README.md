@@ -129,4 +129,7 @@ The testbench reports individual pass/fail checks and a final verification summa
 
 ---
 
-**Author:** [Ayan Bain](https://github.com/Ayan-Bain)
+**Author:** 
+- [Ayan Bain](https://github.com/Ayan-Bain)
+- [Atul Raj](https://github.com/Atul220707)
+- [Avidha Pan](https://github.com/avidha-pan)
